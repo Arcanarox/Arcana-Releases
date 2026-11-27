@@ -56,9 +56,37 @@ hızlı panel, canlı pencere önizlemesi, oyun modu, yapay zeka desteği ve min
 | 🐞 **Hata ayıklama** | Hata olunca, istersen tek tıkla **anonim** olarak geliştiriciye gönder. |
 | 🕹️ **Mini oyunlar** | İnternet gidince Yılan ve Kurt Koşusu; skorunu sıralamaya gönder. |
 
+## 🖼️ Arayüz
+
 <p align="center">
   <img src="assets/ui-style.png" alt="Ayarlar — Stil" width="49%">
+  <img src="assets/ui-colors.png" alt="Ayarlar — Renkler" width="49%">
+</p>
+<p align="center">
   <img src="assets/ui-home.png" alt="Ayarlar — Genel bakış" width="49%">
+  <img src="assets/ui-debug.png" alt="Ayarlar — Hata ayıklama" width="49%">
+</p>
+
+### 🕹️ İnternet gitti mi? Oyna.
+
+<p align="center">
+  <img src="assets/game-runner.png" alt="Kurt Koşusu" width="49%">
+  <img src="assets/game-snake.png" alt="Yılan" width="49%">
+</p>
+
+## 💜 Arcana'ya destek ol
+
+Arcana tek kişilik, tamamen ücretsiz bir proje. Para istemiyorum; şu küçük şeyler bile çok büyük destek:
+
+- ⬇ **İndir ve kullan.** Her indirme sayılıyor ve projenin büyümesine yardım ediyor.
+- ⭐ **Bu sayfaya yıldız ver.** Sağ üstteki **Star** düğmesi; daha çok kişinin Arcana'yı bulmasını sağlar.
+- 📣 **Arkadaşlarınla paylaş.** Masaüstünün ekran görüntüsünü at, nereden bulduğunu söyle.
+- 💬 **[Discord'a katıl](https://discord.gg/s8wB5ft3P).** Fikirlerini yaz, yeni özellikleri ilk sen dene.
+- 🐞 **Hata bildir ya da öneri yaz.** Uygulamada **Ayarlar › Hata bildir**; hata olunca çıkan kartta **Anonim gönder** de yeterli.
+
+<p align="center">
+  <a href="https://github.com/Arcanarox/Arcana-Releases/releases/latest/download/Arcana.exe"><img alt="Arcana'yı indir" src="https://img.shields.io/badge/Arcana'y%C4%B1_indir-%E2%AC%87-ffffff?style=for-the-badge&labelColor=8fa3ff&color=c77dff"></a>
+  <a href="https://github.com/Arcanarox/Arcana-Releases/stargazers"><img alt="Yıldız ver" src="https://img.shields.io/github/stars/Arcanarox/Arcana-Releases?style=for-the-badge&label=y%C4%B1ld%C4%B1z%20ver&logo=github&labelColor=0b0912&color=ffd166"></a>
 </p>
 
 ## 🔄 Güncellemeler
@@ -95,4 +123,7 @@ choose **More info › Run anyway**. Arcana updates itself: when a new release a
 in one click. Error reports are only sent if you allow it, and personal details are removed first.
 
 This repository only contains downloads and release notes; Arcana is closed source.
+
+**Want to support Arcana?** It's free and made by one person. Download it, give this page a ⭐, share it with
+friends, join the [Discord](https://discord.gg/s8wB5ft3P) and send bug reports or ideas from the app.
 </details>
