@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Arcana">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8EF5D6"/>
+      <stop offset="0.55" stop-color="#8FA3FF"/>
+      <stop offset="1" stop-color="#C08BFF"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#g)" fill-rule="evenodd" d="M11 3 24 18 32 15 40 18 53 3 55 23 62 33 50 42 41 57 32 62 23 57 14 42 2 33 9 23Z M17 30 28 32.5 20.5 36Z M47 30 36 32.5 43.5 36Z M27.5 49 36.5 49 32 54.5Z"/>
+  <path fill="#fff" fill-opacity=".22" d="M32 15 36.5 27 32 45 27.5 27Z M9 23 17 30 20.5 36 14 42 2 33Z M55 23 47 30 43.5 36 50 42 62 33Z M11 3 24 18 17 21Z M53 3 40 18 47 21Z"/>
+</svg>
