@@ -105,7 +105,7 @@ ve **Ayarlar › Güncelleme › İndir ve kur** ile kendini günceller. Ayarlar
 - Ayarların, kayıtların ve yapay zeka anahtarların yalnızca **senin bilgisayarında** durur.
 - Hata raporları **yalnızca sen izin verirsen** ve kullanıcı adın, bilgisayarının adı, dosya yolların gibi
   bilgiler silindikten sonra gönderilir.
-- Sunucuda IP adresin kaydedilmez; web sitesi çerez kullanmaz.
+- Sunucuda IP adresin kaydedilmez. Web sitesi yalnızca hesap açarsan bir oturum çerezi kullanır.
 
 Neyin bilgisayarında kaldığını, neyin nereye gittiğini ve bilgilerini nasıl sileceğini
 **[Gizlilik ve güvenlik](SECURITY.tr.md)** sayfasında tek tek anlattık.

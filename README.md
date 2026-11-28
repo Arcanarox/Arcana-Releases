@@ -106,7 +106,7 @@ updates itself from **Settings › Updates › Download and install**. Your sett
 
 - Your settings, logs and AI keys stay **on your PC**.
 - Error reports are sent **only if you allow it**, after your user name, computer name and file paths are removed.
-- Your IP address isn't stored on the server, and the website uses no cookies.
+- Your IP address isn't stored on the server. The website only sets a login cookie if you create an account.
 
 The **[Privacy & security](SECURITY.md)** page explains exactly what stays on your PC, what goes online and how to
 delete your data.

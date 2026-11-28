@@ -51,6 +51,7 @@ You can turn this off, turn it on, or choose "send without asking" anytime in **
 The website ([arcana-dock.vercel.app](https://arcana-dock.vercel.app)) and its database run on Vercel and Neon,
 in the USA. What's stored:
 
+- Your account, if you create one: your username and your password, stored only as a one-way hash (no e-mail)
 - What you write on the requests & ideas board, and your votes
 - Your nickname and score on the leaderboard
 - Error reports you send
@@ -59,7 +60,8 @@ in the USA. What's stored:
 browser information are turned into a **one-way** code with a secret key. Your IP address can't be recovered from
 this code.
 
-The website doesn't use cookies. Your language choice and your votes are only stored in your own browser. Fonts
+The website uses no tracking or advertising cookies. If you create an account, a single login cookie keeps you signed in.
+Your language choice and your votes are only stored in your own browser. Fonts
 are loaded from Google Fonts.
 
 ## 🧹 Deleting your data
