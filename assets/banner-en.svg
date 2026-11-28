@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="1280" height="360" role="img" aria-label="Arcana — Your taskbar, now a spell.">
+  <defs>
+    <radialGradient id="ga" cx="22%" cy="30%" r="45%">
+      <stop offset="0" stop-color="#3fe0b4" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#3fe0b4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gb" cx="80%" cy="18%" r="45%">
+      <stop offset="0" stop-color="#8a5cff" stop-opacity=".6"/>
+      <stop offset="1" stop-color="#8a5cff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gc" cx="55%" cy="110%" r="55%">
+      <stop offset="0" stop-color="#3a5bff" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#3a5bff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="au" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8EF5D6"/>
+      <stop offset=".55" stop-color="#8FA3FF"/>
+      <stop offset="1" stop-color="#C08BFF"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7cffcb"/>
+      <stop offset=".5" stop-color="#6a8cff"/>
+      <stop offset="1" stop-color="#c77dff"/>
+    </linearGradient>
+    <linearGradient id="dim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8b85a8"/>
+      <stop offset=".5" stop-color="#d9d3f2"/>
+      <stop offset="1" stop-color="#8b85a8"/>
+    </linearGradient>
+    <clipPath id="r"><rect width="1280" height="360" rx="24"/></clipPath>
+  </defs>
+  <g clip-path="url(#r)">
+    <rect width="1280" height="360" fill="#0b0912"/>
+    <rect width="1280" height="360" fill="url(#ga)"/>
+    <rect width="1280" height="360" fill="url(#gb)"/>
+    <rect width="1280" height="360" fill="url(#gc)"/>
+    <rect y="357" width="1280" height="3" fill="url(#line)"/>
+    <!-- kurt -->
+    <g transform="translate(560 44) scale(2.5)">
+      <path fill="url(#au)" fill-rule="evenodd" d="M11 3 24 18 32 15 40 18 53 3 55 23 62 33 50 42 41 57 32 62 23 57 14 42 2 33 9 23Z M17 30 28 32.5 20.5 36Z M47 30 36 32.5 43.5 36Z M27.5 49 36.5 49 32 54.5Z"/>
+      <path fill="#fff" fill-opacity=".22" d="M32 15 36.5 27 32 45 27.5 27Z M9 23 17 30 20.5 36 14 42 2 33Z M55 23 47 30 43.5 36 50 42 62 33Z M11 3 24 18 17 21Z M53 3 40 18 47 21Z"/>
+    </g>
+    <text x="640" y="258" text-anchor="middle" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="62" font-weight="800" letter-spacing="-2" fill="#f1ecff">Your taskbar, <tspan fill="url(#dim)">now a spell.</tspan></text>
+    <text x="640" y="304" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="17" fill="#a39cc0">Windows 10 / 11  ·  Free  ·  Updates itself  ·  English / Türkçe</text>
+  </g>
+</svg>

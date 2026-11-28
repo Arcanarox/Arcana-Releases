@@ -1,10 +1,14 @@
 <p align="center">
+  <b>🇹🇷 Türkçe</b> · <a href="README.en.md">🇬🇧 English</a>
+</p>
+
+<p align="center">
   <img src="assets/banner.svg" alt="Arcana — Görev çubuğun, artık bir büyü." width="100%">
 </p>
 
 <p align="center">
   <a href="https://github.com/Arcanarox/Arcana-Releases/releases/latest/download/Arcana.exe"><img alt="Windows için indir" src="https://img.shields.io/badge/Windows_i%C3%A7in_indir-Arcana.exe-ffffff?style=for-the-badge&logo=windows&logoColor=120f1c&labelColor=ffffff&color=8fa3ff"></a>
-  <a href="https://discord.gg/s8wB5ft3P"><img alt="Discord" src="https://img.shields.io/badge/Discord-Topluluk-5865F2?style=for-the-badge&logo=discord&logoColor=white&labelColor=0b0912"></a>
+  <a href="https://discord.gg/s8wB5ft3P"><img alt="Discord" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Farcana-dock.vercel.app%2Fapi%2Fdiscord&query=%24.members&suffix=%20%C3%BCye&label=Discord&style=for-the-badge&logo=discord&logoColor=white&labelColor=0b0912&color=5865F2"></a>
 </p>
 <p align="center">
   <a href="https://github.com/Arcanarox/Arcana-Releases/releases/latest"><img alt="Son sürüm" src="https://img.shields.io/github/v/release/Arcanarox/Arcana-Releases?style=flat-square&label=son%20s%C3%BCr%C3%BCm&labelColor=0b0912&color=7cffcb"></a>
@@ -17,8 +21,8 @@
   <img src="assets/dock-magic-aurora.png" alt="Arcana dock — Büyülü stil" width="92%">
 </p>
 
-Arcana, Windows görev çubuğunun yerini alan ücretsiz bir dock. Onlarca stil, ekranın üstünde müzik ve ses ikonu,
-hızlı panel, canlı pencere önizlemesi, oyun modu, yapay zeka desteği ve mini oyunlar tek bir dosyada.
+**Arcana, Windows görev çubuğunun (taskbar) yerini alan ücretsiz bir dock.** Onlarca stil, ekranın üstünde müzik ve
+ses ikonu, hızlı panel, canlı pencere önizlemesi, oyun modu, yapay zeka desteği ve mini oyunlar tek bir dosyada.
 
 > Bu depo yalnızca **indirme dosyalarını** ve sürüm notlarını içerir. Arcana kapalı kaynaktır.
 
@@ -117,21 +121,10 @@ Get-FileHash .\Arcana.exe -Algorithm SHA256
 - Uygulamada **Ayarlar › Hata bildir**, **Hata ayıklama** ya da **Asistan**
 - [Discord sunucusu](https://discord.gg/s8wB5ft3P)
 
+- Web sitesi: [arcana-dock.vercel.app](https://arcana-dock.vercel.app)
+
 ---
 
-<details>
-<summary><b>English</b></summary>
-
-Arcana is a free dock that replaces the Windows taskbar: dozens of styles, a music and volume icon at the top of the
-screen, a quick panel, live window previews, game mode, AI support and mini games, all in one file.
-
-Download `Arcana.exe` from **Releases** and run it; no installer needed. If Windows warns about an unknown publisher,
-choose **More info › Run anyway**. Arcana updates itself: when a new release appears here, it tells you and installs it
-in one click. Error reports are only sent if you allow it, and personal details are removed first.
-See [Privacy & security](SECURITY.md) for exactly what stays on your PC and what goes online.
-
-This repository only contains downloads and release notes; Arcana is closed source.
-
-**Want to support Arcana?** It's free and made by one person. Download it, give this page a ⭐, share it with
-friends, join the [Discord](https://discord.gg/s8wB5ft3P) and send bug reports or ideas from the app.
-</details>
+<p align="center">
+  🇬🇧 <b>English?</b> Read this page in English: <a href="README.en.md"><b>README.en.md</b></a>
+</p>
