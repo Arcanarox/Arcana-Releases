@@ -94,16 +94,23 @@ Arcana tek kişilik, tamamen ücretsiz bir proje. Para istemiyorum; şu küçük
 Bir şey yapmana gerek yok. Arcana her açılışta bu depodaki son sürümü denetler, varsa tepside haber verir
 ve **Ayarlar › Güncelleme › İndir ve kur** ile kendini günceller. Ayarların korunur.
 
-## 🔒 Güvenlik
+## 🔒 Gizlilik ve güvenlik
+
+**Arcana seni takip etmez.** Reklam yok, hesap yok, kullanım istatistiği toplanmaz.
+
+- Ayarların, kayıtların ve yapay zeka anahtarların yalnızca **senin bilgisayarında** durur.
+- Hata raporları **yalnızca sen izin verirsen** ve kullanıcı adın, bilgisayarının adı, dosya yolların gibi
+  bilgiler silindikten sonra gönderilir.
+- Sunucuda IP adresin kaydedilmez; web sitesi çerez kullanmaz.
+
+Neyin bilgisayarında kaldığını, neyin nereye gittiğini ve bilgilerini nasıl sileceğini
+**[Gizlilik ve güvenlik](SECURITY.md)** sayfasında tek tek anlattık.
 
 İndirdiğin dosyanın değişmediğini kontrol etmek için her sürümde `Arcana.exe.sha256` dosyası bulunur:
 
 ```powershell
 Get-FileHash .\Arcana.exe -Algorithm SHA256
 ```
-
-Arcana seni takip etmez. Hata raporları yalnızca sen izin verirsen ve kullanıcı adın, dosya yolların gibi
-bilgiler silindikten sonra gönderilir.
 
 ## 💬 Destek
 
@@ -121,6 +128,7 @@ screen, a quick panel, live window previews, game mode, AI support and mini game
 Download `Arcana.exe` from **Releases** and run it; no installer needed. If Windows warns about an unknown publisher,
 choose **More info › Run anyway**. Arcana updates itself: when a new release appears here, it tells you and installs it
 in one click. Error reports are only sent if you allow it, and personal details are removed first.
+See [Privacy & security](SECURITY.md) for exactly what stays on your PC and what goes online.
 
 This repository only contains downloads and release notes; Arcana is closed source.
 
