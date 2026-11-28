@@ -1,24 +1,60 @@
-This is free and unencumbered software released into the public domain.
+Arcana Freeware License
+Copyright (c) 2026 Arcanarox. All rights reserved.
 
-Anyone is free to copy, modify, publish, use, compile, sell, or
-distribute this software, either in source code form or as a compiled
-binary, for any purpose, commercial or non-commercial, and by any
-means.
+Arcana ("the Software") is proprietary, closed-source software. It is provided free of
+charge, but it is not open source and it is not in the public domain.
 
-In jurisdictions that recognize copyright laws, the author or authors
-of this software dedicate any and all copyright interest in the
-software to the public domain. We make this dedication for the benefit
-of the public at large and to the detriment of our heirs and
-successors. We intend this dedication to be an overt act of
-relinquishment in perpetuity of all present and future rights to this
-software under copyright law.
+1. PERMITTED USE
+   You may download, install and use the Software free of charge on any number of your
+   own computers, for personal or commercial purposes.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
-EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
-MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
-IN NO EVENT SHALL THE AUTHORS BE LIABLE FOR ANY CLAIM, DAMAGES OR
-OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
-ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
-OTHER DEALINGS IN THE SOFTWARE.
+2. RESTRICTIONS
+   Without prior written permission from the copyright holder, you may NOT:
+   a) redistribute, re-upload, mirror, sell, rent or sublicense the Software, or bundle
+      it with other software or installers. Share the official download links instead:
+      https://arcanadock.com and https://github.com/Arcanarox/Arcana-Releases;
+   b) modify, patch, or create derivative works of the Software;
+   c) decompile, disassemble or reverse engineer the Software, except to the extent that
+      applicable law expressly permits it despite this restriction;
+   d) remove or change any copyright notices, names, logos or branding.
 
-For more information, please refer to <https://unlicense.org>
+3. OWNERSHIP
+   The Software, its name "Arcana", its wolf logo and all related artwork are owned by the
+   copyright holder. This license gives you no rights to them other than those in
+   section 1.
+
+4. UPDATES AND ONLINE FEATURES
+   The Software may check for updates and use online features as described in the
+   Privacy & security page (SECURITY.md). The copyright holder may change or discontinue
+   the Software or its online features at any time.
+
+5. NO WARRANTY
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+   INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+   PARTICULAR PURPOSE AND NONINFRINGEMENT.
+
+6. LIMITATION OF LIABILITY
+   TO THE MAXIMUM EXTENT PERMITTED BY LAW, IN NO EVENT SHALL THE COPYRIGHT HOLDER BE
+   LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM, OUT OF OR IN CONNECTION
+   WITH THE SOFTWARE OR ITS USE.
+
+7. TERMINATION
+   This license ends automatically if you break any of its terms. You must then stop
+   using the Software and delete all copies.
+
+By installing or using the Software you agree to these terms.
+
+---------------------------------------------------------------------------------------
+
+Arcana Ücretsiz Yazılım Lisansı (Türkçe özet — bağlayıcı metin yukarıdaki İngilizce metindir)
+Telif hakkı (c) 2026 Arcanarox. Tüm hakları saklıdır.
+
+Arcana ücretsizdir ama kapalı kaynaktır; kamu malı değildir.
+• Kendi bilgisayarlarında kişisel ya da ticari amaçla ücretsiz kullanabilirsin.
+• İzin almadan başka yerde yayınlayamaz, satamaz, kiralayamaz, değiştiremez ya da
+  tersine mühendislik yapamazsın. Paylaşmak için resmi bağlantıları kullan:
+  https://arcanadock.com ve https://github.com/Arcanarox/Arcana-Releases
+• "Arcana" adı, kurt logosu ve görseller sahibine aittir.
+• Yazılım "olduğu gibi" sunulur; hiçbir garanti verilmez ve doğabilecek zararlardan
+  sorumluluk kabul edilmez.
+• Şartlara uymazsan lisans kendiliğinden sona erer.
