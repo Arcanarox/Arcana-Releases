@@ -53,6 +53,8 @@ Web sitesi ([arcana-dock.vercel.app](https://arcana-dock.vercel.app)) ve veritab
 ABD'de çalışır. Tutulanlar:
 
 - Hesap açarsan: kullanıcı adın ve şifren; şifre geri çözülemeyen tek yönlü bir özet olarak saklanır (e-posta istenmez)
+- Topluluk forumunda açtığın konular ve cevapların
+- **Eşleş & oyna** sohbetleri: kayıtsız (misafir) sohbetler ve kaydetmediğin sohbetler **1 gün** sonra, kaydettiğin sohbetler **90 gün** sonra silinir. Misafir kimlikleri 2 gün sonra silinir. "Bildir"e basılan bir sohbetin son 30 mesajı incelenmek üzere yöneticiye gider.
 - İstek ve öneri panosuna yazdıkların ve oyların
 - Sıralamadaki takma adın ve skorun
 - Gönderdiğin hata raporları
@@ -60,7 +62,7 @@ ABD'de çalışır. Tutulanlar:
 **IP adresin kaydedilmez.** Spam'i önlemek ve aynı kişinin iki kez oy vermesini engellemek için IP adresin ve
 tarayıcı bilgin gizli bir anahtarla **tek yönlü** bir koda çevrilir. Bu koddan IP adresin geri çıkarılamaz.
 
-Web sitesi izleme ya da reklam çerezi kullanmaz. Hesap açarsan, girişli kalman için tek bir oturum çerezi kullanılır.
+Web sitesi izleme ya da reklam çerezi kullanmaz. Hesap açarsan ya da kayıtsız sohbet edersen, oturumun için tek bir çerez kullanılır.
 Dil seçimin ve verdiğin oylar yalnızca kendi tarayıcında saklanır. Yazı tipleri
 Google Fonts'tan yüklenir.
 

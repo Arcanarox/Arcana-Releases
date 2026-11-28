@@ -52,6 +52,8 @@ The website ([arcana-dock.vercel.app](https://arcana-dock.vercel.app)) and its d
 in the USA. What's stored:
 
 - Your account, if you create one: your username and your password, stored only as a one-way hash (no e-mail)
+- Topics and replies you post in the community forum
+- **Match & play** chats: guest chats and chats you don't save are deleted after **1 day**; chats you save are deleted after **90 days**. Guest identities are deleted after 2 days. If a chat is reported, its last 30 messages go to the admin for review.
 - What you write on the requests & ideas board, and your votes
 - Your nickname and score on the leaderboard
 - Error reports you send
@@ -60,7 +62,7 @@ in the USA. What's stored:
 browser information are turned into a **one-way** code with a secret key. Your IP address can't be recovered from
 this code.
 
-The website uses no tracking or advertising cookies. If you create an account, a single login cookie keeps you signed in.
+The website uses no tracking or advertising cookies. If you create an account or chat as a guest, a single session cookie is used.
 Your language choice and your votes are only stored in your own browser. Fonts
 are loaded from Google Fonts.
 
