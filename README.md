@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://github.com/Arcanarox/Arcana-Releases/releases/latest/download/Arcana.exe"><img alt="Download for Windows" src="https://img.shields.io/badge/Download_for_Windows-Arcana.exe-ffffff?style=for-the-badge&logo=windows&logoColor=120f1c&labelColor=ffffff&color=8fa3ff"></a>
-  <a href="https://discord.gg/s8wB5ft3P"><img alt="Discord" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Farcana-dock.vercel.app%2Fapi%2Fdiscord&query=%24.members&suffix=%20members&label=Discord&style=for-the-badge&logo=discord&logoColor=white&labelColor=0b0912&color=5865F2"></a>
+  <a href="https://discord.gg/s8wB5ft3P"><img alt="Discord" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Farcanadock.com%2Fapi%2Fdiscord&query=%24.members&suffix=%20members&label=Discord&style=for-the-badge&logo=discord&logoColor=white&labelColor=0b0912&color=5865F2"></a>
 </p>
 <p align="center">
   <a href="https://github.com/Arcanarox/Arcana-Releases/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/Arcanarox/Arcana-Releases?style=flat-square&label=latest&labelColor=0b0912&color=7cffcb"></a>
@@ -121,7 +121,7 @@ Get-FileHash .\Arcana.exe -Algorithm SHA256
 
 - In the app: **Settings › Report a bug**, **Debugging** or **Assistant**
 - [Discord server](https://discord.gg/s8wB5ft3P)
-- Website: [arcana-dock.vercel.app](https://arcana-dock.vercel.app)
+- Website: [arcanadock.com](https://arcanadock.com)
 
 ---
 

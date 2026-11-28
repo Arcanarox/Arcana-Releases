@@ -49,7 +49,7 @@ Bunu istediğin zaman **Ayarlar › Hata ayıklama**'dan kapatabilir, açabilir 
 
 ## 🗄️ Sunucuda ne tutulur?
 
-Web sitesi ([arcana-dock.vercel.app](https://arcana-dock.vercel.app)) ve veritabanı Vercel ve Neon üzerinde,
+Web sitesi ([arcanadock.com](https://arcanadock.com)) ve veritabanı Vercel ve Neon üzerinde,
 ABD'de çalışır. Tutulanlar:
 
 - Hesap açarsan: kullanıcı adın ve şifren; şifre geri çözülemeyen tek yönlü bir özet olarak saklanır (e-posta istenmez)
@@ -74,7 +74,7 @@ Google Fonts'tan yüklenir.
 
 ## 🛡️ Güvenlik
 
-- Arcana'yı **yalnızca bu GitHub sayfasından ya da [resmi siteden](https://arcana-dock.vercel.app)** indir. Başka yerlerden
+- Arcana'yı **yalnızca bu GitHub sayfasından ya da [resmi siteden](https://arcanadock.com)** indir. Başka yerlerden
   indirilen dosyalar değiştirilmiş olabilir.
 - Her sürümde `Arcana.exe.sha256` dosyası bulunur. İndirdiğin dosyanın değişmediğini şöyle kontrol edebilirsin;
   çıkan kod sürüm sayfasındakiyle aynı olmalı:

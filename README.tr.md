@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://github.com/Arcanarox/Arcana-Releases/releases/latest/download/Arcana.exe"><img alt="Windows için indir" src="https://img.shields.io/badge/Windows_i%C3%A7in_indir-Arcana.exe-ffffff?style=for-the-badge&logo=windows&logoColor=120f1c&labelColor=ffffff&color=8fa3ff"></a>
-  <a href="https://discord.gg/s8wB5ft3P"><img alt="Discord" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Farcana-dock.vercel.app%2Fapi%2Fdiscord&query=%24.members&suffix=%20%C3%BCye&label=Discord&style=for-the-badge&logo=discord&logoColor=white&labelColor=0b0912&color=5865F2"></a>
+  <a href="https://discord.gg/s8wB5ft3P"><img alt="Discord" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Farcanadock.com%2Fapi%2Fdiscord&query=%24.members&suffix=%20%C3%BCye&label=Discord&style=for-the-badge&logo=discord&logoColor=white&labelColor=0b0912&color=5865F2"></a>
 </p>
 <p align="center">
   <a href="https://github.com/Arcanarox/Arcana-Releases/releases/latest"><img alt="Son sürüm" src="https://img.shields.io/github/v/release/Arcanarox/Arcana-Releases?style=flat-square&label=son%20s%C3%BCr%C3%BCm&labelColor=0b0912&color=7cffcb"></a>
@@ -121,7 +121,7 @@ Get-FileHash .\Arcana.exe -Algorithm SHA256
 - Uygulamada **Ayarlar › Hata bildir**, **Hata ayıklama** ya da **Asistan**
 - [Discord sunucusu](https://discord.gg/s8wB5ft3P)
 
-- Web sitesi: [arcana-dock.vercel.app](https://arcana-dock.vercel.app)
+- Web sitesi: [arcanadock.com](https://arcanadock.com)
 
 ---
 

@@ -48,7 +48,7 @@ You can turn this off, turn it on, or choose "send without asking" anytime in **
 
 ## 🗄️ What's stored on the server?
 
-The website ([arcana-dock.vercel.app](https://arcana-dock.vercel.app)) and its database run on Vercel and Neon,
+The website ([arcanadock.com](https://arcanadock.com)) and its database run on Vercel and Neon,
 in the USA. What's stored:
 
 - Your account, if you create one: your username and your password, stored only as a one-way hash (no e-mail)
@@ -74,7 +74,7 @@ are loaded from Google Fonts.
 
 ## 🛡️ Security
 
-- Only download Arcana **from this GitHub page or the [official website](https://arcana-dock.vercel.app)**.
+- Only download Arcana **from this GitHub page or the [official website](https://arcanadock.com)**.
   Files downloaded from anywhere else may have been changed.
 - Every release includes an `Arcana.exe.sha256` file. You can check that your download wasn't changed like this;
   the code you get should match the one on the release page:
