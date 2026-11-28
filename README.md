@@ -1,130 +1,130 @@
 <p align="center">
-  <b>🇹🇷 Türkçe</b> · <a href="README.en.md">🇬🇧 English</a>
+  <b>🇬🇧 English</b> · <a href="README.tr.md">🇹🇷 Türkçe</a>
 </p>
 
 <p align="center">
-  <img src="assets/banner.svg" alt="Arcana — Görev çubuğun, artık bir büyü." width="100%">
+  <img src="assets/banner-en.svg" alt="Arcana — Your taskbar, now a spell." width="100%">
 </p>
 
 <p align="center">
-  <a href="https://github.com/Arcanarox/Arcana-Releases/releases/latest/download/Arcana.exe"><img alt="Windows için indir" src="https://img.shields.io/badge/Windows_i%C3%A7in_indir-Arcana.exe-ffffff?style=for-the-badge&logo=windows&logoColor=120f1c&labelColor=ffffff&color=8fa3ff"></a>
-  <a href="https://discord.gg/s8wB5ft3P"><img alt="Discord" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Farcana-dock.vercel.app%2Fapi%2Fdiscord&query=%24.members&suffix=%20%C3%BCye&label=Discord&style=for-the-badge&logo=discord&logoColor=white&labelColor=0b0912&color=5865F2"></a>
+  <a href="https://github.com/Arcanarox/Arcana-Releases/releases/latest/download/Arcana.exe"><img alt="Download for Windows" src="https://img.shields.io/badge/Download_for_Windows-Arcana.exe-ffffff?style=for-the-badge&logo=windows&logoColor=120f1c&labelColor=ffffff&color=8fa3ff"></a>
+  <a href="https://discord.gg/s8wB5ft3P"><img alt="Discord" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Farcana-dock.vercel.app%2Fapi%2Fdiscord&query=%24.members&suffix=%20members&label=Discord&style=for-the-badge&logo=discord&logoColor=white&labelColor=0b0912&color=5865F2"></a>
 </p>
 <p align="center">
-  <a href="https://github.com/Arcanarox/Arcana-Releases/releases/latest"><img alt="Son sürüm" src="https://img.shields.io/github/v/release/Arcanarox/Arcana-Releases?style=flat-square&label=son%20s%C3%BCr%C3%BCm&labelColor=0b0912&color=7cffcb"></a>
-  <a href="https://github.com/Arcanarox/Arcana-Releases/releases"><img alt="İndirme" src="https://img.shields.io/github/downloads/Arcanarox/Arcana-Releases/total?style=flat-square&label=indirme&labelColor=0b0912&color=c77dff"></a>
+  <a href="https://github.com/Arcanarox/Arcana-Releases/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/Arcanarox/Arcana-Releases?style=flat-square&label=latest&labelColor=0b0912&color=7cffcb"></a>
+  <a href="https://github.com/Arcanarox/Arcana-Releases/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/Arcanarox/Arcana-Releases/total?style=flat-square&label=downloads&labelColor=0b0912&color=c77dff"></a>
   <img alt="Windows 10 / 11" src="https://img.shields.io/badge/Windows-10%20%2F%2011-6a8cff?style=flat-square&labelColor=0b0912">
-  <img alt="Ücretsiz" src="https://img.shields.io/badge/%C3%BCcretsiz-sonsuza%20dek-8ef5d6?style=flat-square&labelColor=0b0912">
+  <img alt="Free" src="https://img.shields.io/badge/free-forever-8ef5d6?style=flat-square&labelColor=0b0912">
 </p>
 
 <p align="center">
-  <img src="assets/dock-magic-aurora.png" alt="Arcana dock — Büyülü stil" width="92%">
+  <img src="assets/dock-magic-aurora.png" alt="Arcana dock — Magical style" width="92%">
 </p>
 
-**Arcana, Windows görev çubuğunun (taskbar) yerini alan ücretsiz bir dock.** Onlarca stil, ekranın üstünde müzik ve
-ses ikonu, hızlı panel, canlı pencere önizlemesi, oyun modu, yapay zeka desteği ve mini oyunlar tek bir dosyada.
+**Arcana is a free taskbar replacement and dock for Windows.** Dozens of styles, a music and volume icon at the top of
+the screen, a quick panel, live window previews, game mode, AI support and mini games, all in one file.
 
-> Bu depo yalnızca **indirme dosyalarını** ve sürüm notlarını içerir. Arcana kapalı kaynaktır.
+> This repository only contains **downloads** and release notes. Arcana is closed source.
 
-## ⬇ İndir
+## ⬇ Download
 
-1. Sağdaki **Releases** bölümünden ya da yukarıdaki düğmeden en son `Arcana.exe` dosyasını indir.
-2. Çift tıkla. Kurulum yok; .NET dahil her şey tek dosyanın içinde.
-3. Windows "bilinmeyen yayıncı" uyarısı verirse **Ek bilgi › Yine de çalıştır** de.
+1. Download the latest `Arcana.exe` from **Releases** on the right, or with the button above.
+2. Double-click it. No installer; .NET and everything else is inside one file.
+3. If Windows warns about an "unknown publisher", choose **More info › Run anyway**.
 
-## ✨ Tek bir dock değil, onlarca
+## ✨ Not one dock — dozens
 
-6 hazır stil × 5 tema. Kendi renklerini, cam ya da resim zemini, istediğin boyutu da seçebilirsin.
+6 preset styles × 5 themes. You can also pick your own colors, a glass or image background, and any size.
 
 | | |
 |:---:|:---:|
-| <img src="assets/dock-neon-dragon.png" alt="Neon · Ejderha Ateşi"> | <img src="assets/dock-glass-abyss.png" alt="Cam · Derin Abis"> |
-| **Neon** · Ejderha Ateşi | **Cam** · Derin Abis |
-| <img src="assets/dock-rainbow-fairy.png" alt="Gökkuşağı · Peri Bahçesi"> | <img src="assets/dock-minimal-gold.png" alt="Minimal · Gece Yarısı Altını"> |
-| **Gökkuşağı** · Peri Bahçesi | **Minimal** · kenara yapışık |
+| <img src="assets/dock-neon-dragon.png" alt="Neon · Dragon Fire"> | <img src="assets/dock-glass-abyss.png" alt="Glass · Deep Abyss"> |
+| **Neon** · Dragon Fire | **Glass** · Deep Abyss |
+| <img src="assets/dock-rainbow-fairy.png" alt="Rainbow · Fairy Garden"> | <img src="assets/dock-minimal-gold.png" alt="Minimal · Midnight Gold"> |
+| **Rainbow** · Fairy Garden | **Minimal** · stuck to the edge |
 
 <p align="center">
-  <img src="assets/dock-lite-aurora.png" alt="Sade stil" width="100%"><br>
-  <b>Sade</b> · oyun ve FPS dostu, tam genişlik
+  <img src="assets/dock-lite-aurora.png" alt="Lite style" width="100%"><br>
+  <b>Lite</b> · game and FPS friendly, full width
 </p>
 
-## 🐺 Neler var
+## 🐺 What's inside
 
 | | |
 |---|---|
-| 🎵 **Müzik ve ses ikonu** | Ekranın üstünde çalan şarkı, saat ve hava durumu. Şarkıda ileri-geri sar, sesi çubukla ayarla. |
-| ⚙️ **Hızlı panel** | Wi-Fi, parlaklık, ses, takvim ve zamanlayıcı tek yerde (taçta orta tık). |
-| 🪟 **Canlı önizleme** | Açık bir uygulamanın üstüne gel, pencerelerini canlı gör. |
-| 🎮 **Oyun modu** | Tam ekran oyunda dock aşağı iner ve tamamen durur; FPS'ine dokunmaz. |
-| 🤖 **Yapay zeka desteği** | Sorununu sor; istersen kendi Claude, Gemini, Grok ya da ChatGPT anahtarını bağla. |
-| 🐞 **Hata ayıklama** | Hata olunca, istersen tek tıkla **anonim** olarak geliştiriciye gönder. |
-| 🕹️ **Mini oyunlar** | İnternet gidince Yılan ve Kurt Koşusu; skorunu sıralamaya gönder. |
+| 🎵 **Music & volume icon** | The current song, clock and weather at the top of the screen. Seek through the song, set the volume with a bar. |
+| ⚙️ **Quick panel** | Wi-Fi, brightness, volume, calendar and a timer in one place (middle-click the crown). |
+| 🪟 **Live previews** | Hover an open app to see its windows live. |
+| 🎮 **Game mode** | In fullscreen games the dock slides down and stops completely; your FPS is untouched. |
+| 🤖 **AI support** | Ask about your problem, or connect your own Claude, Gemini, Grok or ChatGPT key. |
+| 🐞 **Debugging** | When something goes wrong, send it to the developer **anonymously** in one click, if you want to. |
+| 🕹️ **Mini games** | Snake and Wolf Run when the internet drops; send your score to the leaderboard. |
 
-## 🖼️ Arayüz
-
-<p align="center">
-  <img src="assets/ui-style.png" alt="Ayarlar — Stil" width="49%">
-  <img src="assets/ui-colors.png" alt="Ayarlar — Renkler" width="49%">
-</p>
-<p align="center">
-  <img src="assets/ui-home.png" alt="Ayarlar — Genel bakış" width="49%">
-  <img src="assets/ui-debug.png" alt="Ayarlar — Hata ayıklama" width="49%">
-</p>
-
-### 🕹️ İnternet gitti mi? Oyna.
+## 🖼️ Interface
 
 <p align="center">
-  <img src="assets/game-runner.png" alt="Kurt Koşusu" width="49%">
-  <img src="assets/game-snake.png" alt="Yılan" width="49%">
+  <img src="assets/ui-style.png" alt="Settings — Style" width="49%">
+  <img src="assets/ui-colors.png" alt="Settings — Colors" width="49%">
+</p>
+<p align="center">
+  <img src="assets/ui-home.png" alt="Settings — Overview" width="49%">
+  <img src="assets/ui-debug.png" alt="Settings — Debugging" width="49%">
 </p>
 
-## 💜 Arcana'ya destek ol
+The app is available in English and Turkish; switch in **Settings › Language**.
 
-Arcana tek kişilik, tamamen ücretsiz bir proje. Para istemiyorum; şu küçük şeyler bile çok büyük destek:
-
-- ⬇ **İndir ve kullan.** Her indirme sayılıyor ve projenin büyümesine yardım ediyor.
-- ⭐ **Bu sayfaya yıldız ver.** Sağ üstteki **Star** düğmesi; daha çok kişinin Arcana'yı bulmasını sağlar.
-- 📣 **Arkadaşlarınla paylaş.** Masaüstünün ekran görüntüsünü at, nereden bulduğunu söyle.
-- 💬 **[Discord'a katıl](https://discord.gg/s8wB5ft3P).** Fikirlerini yaz, yeni özellikleri ilk sen dene.
-- 🐞 **Hata bildir ya da öneri yaz.** Uygulamada **Ayarlar › Hata bildir**; hata olunca çıkan kartta **Anonim gönder** de yeterli.
+### 🕹️ Internet down? Play.
 
 <p align="center">
-  <a href="https://github.com/Arcanarox/Arcana-Releases/releases/latest/download/Arcana.exe"><img alt="Arcana'yı indir" src="https://img.shields.io/badge/Arcana'y%C4%B1_indir-%E2%AC%87-ffffff?style=for-the-badge&labelColor=8fa3ff&color=c77dff"></a>
-  <a href="https://github.com/Arcanarox/Arcana-Releases/stargazers"><img alt="Yıldız ver" src="https://img.shields.io/github/stars/Arcanarox/Arcana-Releases?style=for-the-badge&label=y%C4%B1ld%C4%B1z%20ver&logo=github&labelColor=0b0912&color=ffd166"></a>
+  <img src="assets/game-runner.png" alt="Wolf Run" width="49%">
+  <img src="assets/game-snake.png" alt="Snake" width="49%">
 </p>
 
-## 🔄 Güncellemeler
+## 💜 Support Arcana
 
-Bir şey yapmana gerek yok. Arcana her açılışta bu depodaki son sürümü denetler, varsa tepside haber verir
-ve **Ayarlar › Güncelleme › İndir ve kur** ile kendini günceller. Ayarların korunur.
+Arcana is a completely free project made by one person. I'm not asking for money; even these small things help a lot:
 
-## 🔒 Gizlilik ve güvenlik
+- ⬇ **Download and use it.** Every download counts and helps the project grow.
+- ⭐ **Star this page.** The **Star** button at the top right helps more people find Arcana.
+- 📣 **Share it with friends.** Post a screenshot of your desktop and tell people where you found it.
+- 💬 **[Join the Discord](https://discord.gg/s8wB5ft3P).** Share your ideas and try new features first.
+- 🐞 **Report bugs or suggest ideas.** In the app, use **Settings › Report a bug**, or just choose **Send anonymously** on the error card.
 
-**Arcana seni takip etmez.** Reklam yok, hesap yok, kullanım istatistiği toplanmaz.
+<p align="center">
+  <a href="https://github.com/Arcanarox/Arcana-Releases/releases/latest/download/Arcana.exe"><img alt="Download Arcana" src="https://img.shields.io/badge/Download_Arcana-%E2%AC%87-ffffff?style=for-the-badge&labelColor=8fa3ff&color=c77dff"></a>
+  <a href="https://github.com/Arcanarox/Arcana-Releases/stargazers"><img alt="Give a star" src="https://img.shields.io/github/stars/Arcanarox/Arcana-Releases?style=for-the-badge&label=give%20a%20star&logo=github&labelColor=0b0912&color=ffd166"></a>
+</p>
 
-- Ayarların, kayıtların ve yapay zeka anahtarların yalnızca **senin bilgisayarında** durur.
-- Hata raporları **yalnızca sen izin verirsen** ve kullanıcı adın, bilgisayarının adı, dosya yolların gibi
-  bilgiler silindikten sonra gönderilir.
-- Sunucuda IP adresin kaydedilmez; web sitesi çerez kullanmaz.
+## 🔄 Updates
 
-Neyin bilgisayarında kaldığını, neyin nereye gittiğini ve bilgilerini nasıl sileceğini
-**[Gizlilik ve güvenlik](SECURITY.md)** sayfasında tek tek anlattık.
+You don't have to do anything. Arcana checks this page for a new release on every start, tells you in the tray, and
+updates itself from **Settings › Updates › Download and install**. Your settings are kept.
 
-İndirdiğin dosyanın değişmediğini kontrol etmek için her sürümde `Arcana.exe.sha256` dosyası bulunur:
+## 🔒 Privacy & security
+
+**Arcana doesn't track you.** No ads, no account, no usage statistics.
+
+- Your settings, logs and AI keys stay **on your PC**.
+- Error reports are sent **only if you allow it**, after your user name, computer name and file paths are removed.
+- Your IP address isn't stored on the server, and the website uses no cookies.
+
+The **[Privacy & security](SECURITY.md)** page explains exactly what stays on your PC, what goes online and how to
+delete your data.
+
+Each release includes an `Arcana.exe.sha256` file so you can check that your download wasn't changed:
 
 ```powershell
 Get-FileHash .\Arcana.exe -Algorithm SHA256
 ```
 
-## 💬 Destek
+## 💬 Help
 
-- Uygulamada **Ayarlar › Hata bildir**, **Hata ayıklama** ya da **Asistan**
-- [Discord sunucusu](https://discord.gg/s8wB5ft3P)
-
-- Web sitesi: [arcana-dock.vercel.app](https://arcana-dock.vercel.app)
+- In the app: **Settings › Report a bug**, **Debugging** or **Assistant**
+- [Discord server](https://discord.gg/s8wB5ft3P)
+- Website: [arcana-dock.vercel.app](https://arcana-dock.vercel.app)
 
 ---
 
 <p align="center">
-  🇬🇧 <b>English?</b> Read this page in English: <a href="README.en.md"><b>README.en.md</b></a>
+  🇹🇷 <b>Türkçe mi?</b> Bu sayfayı Türkçe oku: <a href="README.tr.md"><b>README.tr.md</b></a>
 </p>

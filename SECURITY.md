@@ -1,115 +1,89 @@
-# 🔒 Gizlilik ve güvenlik
+<p align="center">
+  <b>🇬🇧 English</b> · <a href="SECURITY.tr.md">🇹🇷 Türkçe</a>
+</p>
 
-Arcana'nın hangi bilgileri kullandığını, neyin bilgisayarında kaldığını ve neyin internete gittiğini
-burada açıkça anlatıyoruz. Kısaca: **Arcana seni takip etmez.** Reklam yok, hesap yok, kullanım istatistiği
-(telemetri) toplanmaz. Bir şey internete gidiyorsa ya bir özelliği çalıştırmak için gerekiyordur ya da sen
-göndermeyi seçmişsindir.
+# 🔒 Privacy & security
 
-## 💻 Bilgisayarında kalanlar
+This page explains clearly what information Arcana uses, what stays on your PC and what goes online.
+In short: **Arcana doesn't track you.** No ads, no account, and no usage statistics (telemetry) are collected.
+If something goes online, it's either needed for a feature to work or you chose to send it.
 
-Bu bilgiler hiçbir yere gönderilmez, yalnızca `%AppData%\Arcana` klasöründe durur:
+## 💻 What stays on your PC
 
-| Ne | Neden |
+This information is never sent anywhere; it only lives in the `%AppData%\Arcana` folder:
+
+| What | Why |
 |---|---|
-| Ayarların (`config.json`) | Stil, tema, sabitlenen uygulamalar, seçtiğin şehir, oyun rekorların |
-| Kayıt dosyası (`arcana.log`) | Bir sorun olduğunda neyin ters gittiğini görmek için |
-| Hata kayıtları (`hatalar` klasörü) | Son hataların, **anonimleştirilmiş** olarak |
-| Yapay zeka anahtarların | Windows hesabına bağlı şifrelemeyle (DPAPI) saklanır; başka bir kullanıcı ya da bilgisayar okuyamaz |
+| Your settings (`config.json`) | Style, theme, pinned apps, the city you chose, your game records |
+| Log file (`arcana.log`) | To see what went wrong when there's a problem |
+| Error records (`hatalar` folder) | Your recent errors, **anonymized** |
+| Your AI keys | Stored with encryption tied to your Windows account (DPAPI); another user or PC can't read them |
 
-Dock'ta gördüğün şeyler (açık pencereler, pencere önizlemeleri, çalan şarkı, tepsi simgeleri, pil ve parlaklık)
-Windows'tan anlık okunur ve **hiçbir yere kaydedilmez ya da gönderilmez.**
+What you see on the dock (open windows, window previews, the song playing, tray icons, battery and brightness)
+is read live from Windows and is **never saved or sent anywhere.**
 
-## 🌐 İnternete gidenler
+## 🌐 What goes online
 
-| Ne zaman | Nereye | Ne gider |
+| When | Where | What is sent |
 |---|---|---|
-| Her açılışta (kapatılabilir) | GitHub | Yeni sürüm var mı diye bakılır. Hiçbir kişisel bilgi gönderilmez. |
-| Her açılışta | GitHub | Web sitesinin adresi (`site.json`) okunur. |
-| Hava durumu açıksa | [Open-Meteo](https://open-meteo.com) | Seçtiğin şehir ya da konumun koordinatları. "Konumumu bul" dersen konum Windows'tan, **senin izninle** alınır. |
-| Yapay zeka asistanını kullanırsan | Seçtiğin sağlayıcı (Anthropic, Google, xAI ya da OpenAI) | Yazdığın soru ve kendi anahtarın. Anahtar yalnızca o sağlayıcıya gider. |
-| "Sıralamaya gönder" dersen | Arcana web sitesi | Yazdığın takma ad, skorun ve Arcana sürümü. |
-| "Hata bildir" formunu gönderirsen | Arcana web sitesi ve geliştiricinin Discord kanalı | Yazdıkların, istersen iletişim bilgin ve istersen sistem özeti. |
-| Hata kartında "Anonim gönder" dersen | Arcana web sitesi ve geliştiricinin Discord kanalı | Yalnızca hatanın türü, kodda nerede olduğu, Arcana ve Windows sürümü. |
+| On every start (can be turned off) | GitHub | Checks whether there's a new version. No personal data is sent. |
+| On every start | GitHub | Reads the website address (`site.json`). |
+| If weather is on | [Open-Meteo](https://open-meteo.com) | The city you chose or your location's coordinates. If you use "Find my location", your location is read from Windows **with your permission**. |
+| If you use the AI assistant | The provider you chose (Anthropic, Google, xAI or OpenAI) | Your question and your own key. The key only goes to that provider. |
+| If you choose "Send to leaderboard" | The Arcana website | The nickname you typed, your score and the Arcana version. |
+| If you send the "Report a bug" form | The Arcana website and the developer's Discord channel | What you wrote, your contact info if you add it, and a system summary if you choose to include it. |
+| If you choose "Send anonymously" on the error card | The Arcana website and the developer's Discord channel | Only the type of error, where in the code it happened, and the Arcana and Windows versions. |
 
-### 🐞 Hata raporları nasıl anonimleştirilir?
+### 🐞 How are error reports anonymized?
 
-Bir hata olduğunda Arcana **önce sana sorar.** "Ne gönderilecek?" bağlantısıyla gidecek metnin tamamını
-görebilirsin. Göndermeden önce şunlar otomatik olarak silinir:
+When an error happens, Arcana **asks you first.** With the "What will be sent?" link you can see the full text
+that would be sent. Before sending, these are removed automatically:
 
-- Windows kullanıcı adın ve bilgisayarının adı
-- Dosya ve klasör yolları (yalnızca dosya adı kalır)
-- E-posta adresleri ve IP adresleri
-- Bağlantılardaki ek bilgiler
+- Your Windows user name and your computer's name
+- File and folder paths (only the file name is kept)
+- E-mail addresses and IP addresses
+- Extra information in links
 
-Bunu istediğin zaman **Ayarlar › Hata ayıklama**'dan kapatabilir, açabilir ya da "sormadan gönder" yapabilirsin.
+You can turn this off, turn it on, or choose "send without asking" anytime in **Settings › Debugging**.
 
-## 🗄️ Sunucuda ne tutulur?
+## 🗄️ What's stored on the server?
 
-Web sitesi ([arcana-dock.vercel.app](https://arcana-dock.vercel.app)) ve veritabanı Vercel ve Neon üzerinde,
-ABD'de çalışır. Tutulanlar:
+The website ([arcana-dock.vercel.app](https://arcana-dock.vercel.app)) and its database run on Vercel and Neon,
+in the USA. What's stored:
 
-- İstek ve öneri panosuna yazdıkların ve oyların
-- Sıralamadaki takma adın ve skorun
-- Gönderdiğin hata raporları
+- What you write on the requests & ideas board, and your votes
+- Your nickname and score on the leaderboard
+- Error reports you send
 
-**IP adresin kaydedilmez.** Spam'i önlemek ve aynı kişinin iki kez oy vermesini engellemek için IP adresin ve
-tarayıcı bilgin gizli bir anahtarla **tek yönlü** bir koda çevrilir. Bu koddan IP adresin geri çıkarılamaz.
+**Your IP address isn't stored.** To prevent spam and stop the same person from voting twice, your IP address and
+browser information are turned into a **one-way** code with a secret key. Your IP address can't be recovered from
+this code.
 
-Web sitesi çerez kullanmaz. Dil seçimin ve verdiğin oylar yalnızca kendi tarayıcında saklanır. Yazı tipleri
-Google Fonts'tan yüklenir.
+The website doesn't use cookies. Your language choice and your votes are only stored in your own browser. Fonts
+are loaded from Google Fonts.
 
-## 🧹 Bilgilerini silmek
+## 🧹 Deleting your data
 
-- **Bilgisayarından:** Arcana'yı kapat, `Arcana.exe`'yi ve `%AppData%\Arcana` klasörünü sil. Hepsi bu kadar.
-- **Sunucudan:** Takma adını, isteğini ya da hata raporunun numarasını [Discord](https://discord.gg/s8wB5ft3P)'dan
-  yaz, silelim.
+- **From your PC:** close Arcana, then delete `Arcana.exe` and the `%AppData%\Arcana` folder. That's all.
+- **From the server:** send us your nickname, your request or your error report number on
+  [Discord](https://discord.gg/s8wB5ft3P) and we'll delete it.
 
-## 🛡️ Güvenlik
+## 🛡️ Security
 
-- Arcana'yı **yalnızca bu sayfadan ya da [resmi siteden](https://arcana-dock.vercel.app)** indir. Başka yerlerden
-  indirilen dosyalar değiştirilmiş olabilir.
-- Her sürümde `Arcana.exe.sha256` dosyası bulunur. İndirdiğin dosyanın değişmediğini şöyle kontrol edebilirsin;
-  çıkan kod sürüm sayfasındakiyle aynı olmalı:
+- Only download Arcana **from this GitHub page or the [official website](https://arcana-dock.vercel.app)**.
+  Files downloaded from anywhere else may have been changed.
+- Every release includes an `Arcana.exe.sha256` file. You can check that your download wasn't changed like this;
+  the code you get should match the one on the release page:
 
   ```powershell
   Get-FileHash .\Arcana.exe -Algorithm SHA256
   ```
 
-- Arcana henüz dijital olarak imzalanmadığı için Windows "bilinmeyen yayıncı" uyarısı verebilir:
-  **Ek bilgi › Yine de çalıştır**.
-- Güncellemeler yalnızca bu GitHub sayfasından iner.
+- Arcana isn't digitally signed yet, so Windows may warn about an "unknown publisher":
+  choose **More info › Run anyway**.
+- Updates are only downloaded from this GitHub page.
 
-### Güvenlik açığı bildirmek
+### Reporting a vulnerability
 
-Bir güvenlik açığı bulduysan lütfen herkese açık bir yerde paylaşma. [Discord](https://discord.gg/s8wB5ft3P)
-üzerinden geliştiriciye **özel mesaj** at; en kısa sürede bakıp düzeltelim. Teşekkürler! 💜
-
----
-
-<details>
-<summary><b>English</b></summary>
-
-**Arcana doesn't track you.** No ads, no account, no usage statistics (telemetry).
-
-**Stays on your PC** (in `%AppData%\Arcana`): your settings, a log file, anonymized error records, and your AI keys,
-encrypted to your Windows account. What the dock shows (open windows, previews, the song playing, tray icons, battery,
-brightness) is read live from Windows and never saved or sent.
-
-**Goes online:**
-- On start: an update check and the website address, both from GitHub. No personal data.
-- Weather: the city or coordinates you chose go to Open-Meteo. Your location is only read with your permission.
-- AI assistant: your question and your own key go only to the provider you picked.
-- Leaderboard: the nickname, score and version, only if you choose "Send to leaderboard".
-- Bug reports: only what you write and choose to include.
-- Error reports: **only if you allow it.** Your user name, computer name, file paths, e-mail and IP addresses are
-  removed first. You can see exactly what will be sent, and change this in Settings › Debugging.
-
-**On the server** (Vercel and Neon, in the USA): requests, votes, leaderboard names and scores, and reports you send.
-**Your IP address isn't stored**; it's turned into a one-way code to stop spam. The website uses no cookies.
-
-**Delete your data:** remove `Arcana.exe` and the `%AppData%\Arcana` folder. To remove anything from the server,
-message us on [Discord](https://discord.gg/s8wB5ft3P).
-
-**Security:** only download Arcana from this page or the official website, and check the SHA-256 file. To report a
-vulnerability, please DM the developer on Discord instead of posting it publicly.
-</details>
+If you find a security vulnerability, please don't share it publicly. Send the developer a **direct message** on
+[Discord](https://discord.gg/s8wB5ft3P) and we'll look at it and fix it as soon as possible. Thank you! 💜
