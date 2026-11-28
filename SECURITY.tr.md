@@ -63,7 +63,7 @@ ABD'de çalışır. Tutulanlar:
 tarayıcı bilgin gizli bir anahtarla **tek yönlü** bir koda çevrilir. Bu koddan IP adresin geri çıkarılamaz.
 
 Web sitesi izleme ya da reklam çerezi kullanmaz. Hesap açarsan ya da kayıtsız sohbet edersen, oturumun için tek bir çerez kullanılır.
-Dil seçimin ve verdiğin oylar yalnızca kendi tarayıcında saklanır. Yazı tipleri
+Dil seçimin ve verdiğin oylar yalnızca kendi tarayıcında saklanır. "Şu an sitede" sayısı için tarayıcın rastgele bir numara üretir; sunucu bu numarayı yalnızca son görülme zamanıyla tutar ve 1 günde siler. Yazı tipleri
 Google Fonts'tan yüklenir.
 
 ## 🧹 Bilgilerini silmek

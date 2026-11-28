@@ -63,7 +63,7 @@ browser information are turned into a **one-way** code with a secret key. Your I
 this code.
 
 The website uses no tracking or advertising cookies. If you create an account or chat as a guest, a single session cookie is used.
-Your language choice and your votes are only stored in your own browser. Fonts
+Your language choice and your votes are only stored in your own browser. For the "on the site now" count, your browser makes up a random number; the server keeps only that number and when it was last seen, and deletes it within a day. Fonts
 are loaded from Google Fonts.
 
 ## 🧹 Deleting your data
